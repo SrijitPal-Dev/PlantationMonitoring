@@ -6,12 +6,6 @@ venv/
 __pycache__/
 *.pyc
 
-# Model weights
-models/
-*.pth
-*.pt
-*.tflite
-
 # Streamlit & system files
 .streamlit/
 .DS_Store
